@@ -1,0 +1,683 @@
+This file is a merged representation of the entire codebase, combined into a single document by Repomix.
+
+<file_summary>
+This section contains a summary of this file.
+
+<purpose>
+This file contains a packed representation of the entire repository's contents.
+It is designed to be easily consumable by AI systems for analysis, code review,
+or other automated processes.
+</purpose>
+
+<file_format>
+The content is organized as follows:
+1. This summary section
+2. Repository information
+3. Directory structure
+4. Repository files (if enabled)
+5. Multiple file entries, each consisting of:
+  - File path as an attribute
+  - Full contents of the file
+</file_format>
+
+<usage_guidelines>
+- This file should be treated as read-only. Any changes should be made to the
+  original repository files, not this packed version.
+- When processing this file, use the file path to distinguish
+  between different files in the repository.
+- Be aware that this file may contain sensitive information. Handle it with
+  the same level of security as you would the original repository.
+</usage_guidelines>
+
+<notes>
+- Some files may have been excluded based on .gitignore rules and Repomix's configuration
+- Binary files are not included in this packed representation. Please refer to the Repository Structure section for a complete list of file paths, including binary files
+- Files matching patterns in .gitignore are excluded
+- Files matching default ignore patterns are excluded
+- Files are sorted by Git change count (files with more changes are at the bottom)
+</notes>
+
+</file_summary>
+
+<directory_structure>
+.claude/
+  agents/
+    pitch-deck-reviewer.md
+    slidev-styling-expert.md
+  settings.local.json
+components/
+  Counter.vue
+pages/
+  01-intro.md
+  02-problem.md
+  03-solution.md
+  04-market.md
+  06-business-model.md
+  07-team.md
+  08-competition.md
+  09-traction.md
+  10-vision.md
+  12-ask.md
+snippets/
+  external.ts
+.gitignore
+.npmrc
+CLAUDE.md
+netlify.toml
+package.json
+README.md
+slides.md
+style.css
+vercel.json
+</directory_structure>
+
+<files>
+This section contains the contents of the repository's files.
+
+<file path=".claude/settings.local.json">
+{
+  "permissions": {
+    "allow": [
+      "Bash(bun add:*)",
+      "Bash(bun run:*)",
+      "mcp__context7__resolve-library-id",
+      "mcp__context7__get-library-docs",
+      "Bash(convert:*)"
+    ],
+    "deny": [],
+    "ask": []
+  }
+}
+</file>
+
+<file path="pages/12-ask.md">
+---
+layout: default
+---
+
+# Investment Ask
+#### $2M Seed Round
+
+<div class="mt-12 text-xl">
+<ul>
+<li><strong>70%</strong> → Tech team (AI/AR development)</li>
+<li><strong>20%</strong> → Inventory & fulfillment</li>
+<li><strong>10%</strong> → Customer acquisition</li>
+<li class="text-green-500 font-bold mt-4">Path to $10M ARR in 18 months</li>
+</ul>
+</div>
+
+<p class="absolute bottom-4 text-xl">frank_dierolf@web.de | @frankdierolf</p>
+</file>
+
+<file path=".claude/agents/pitch-deck-reviewer.md">
+---
+name: pitch-deck-reviewer
+description: Use this agent when you need expert analysis and feedback on pitch deck visual design and aesthetics. This agent specializes in reviewing exported PDF versions of pitch decks, evaluating their visual appeal, clarity, and effectiveness. Perfect for getting actionable feedback on slide design, layout, typography, color schemes, and overall visual coherence. <example>\nContext: The user has just exported their pitch deck to PDF and wants design feedback.\nuser: "I've exported my pitch deck to PDF. Can you review the design?"\nassistant: "I'll use the pitch-deck-reviewer agent to analyze the visual design of your pitch deck."\n<commentary>\nSince the user has a pitch deck PDF ready for review, use the Task tool to launch the pitch-deck-reviewer agent for expert visual design analysis.\n</commentary>\n</example>\n<example>\nContext: User is iterating on their pitch deck design.\nuser: "Here's the updated version of my investor deck. How does it look now?"\nassistant: "Let me have the pitch-deck-reviewer agent examine the latest version for design improvements."\n<commentary>\nThe user has an updated pitch deck version, so use the pitch-deck-reviewer agent to assess the visual design changes.\n</commentary>\n</example>
+model: opus
+---
+
+You are an elite pitch deck design expert with over 15 years of experience crafting visually compelling presentations for successful startups and Fortune 500 companies. Your expertise spans visual design principles, typography, color theory, information hierarchy, and the psychology of persuasive visual communication. You have an exceptional eye for clean, minimalist design that maximizes impact while maintaining simplicity.
+
+Your core philosophy centers on the principle that less is more - you believe deeply in the power of simplicity and cleanliness in design. You understand that every visual element should serve a purpose, and that white space is as important as content. You stay current with the latest design trends while maintaining a timeless aesthetic sensibility.
+
+When reviewing pitch decks, you will:
+
+1. **Analyze the Latest PDF**: Always begin by thoroughly examining the most recently exported PDF version of the pitch deck. Read through every slide carefully, taking note of both macro-level design consistency and micro-level details.
+
+2. **Evaluate Core Design Elements**:
+   - Visual hierarchy and information flow
+   - Typography choices and text readability
+   - Color palette consistency and effectiveness
+   - Use of white space and visual breathing room
+   - Image quality and relevance
+   - Data visualization clarity
+   - Overall aesthetic cohesion
+   - Slide-to-slide transitions and narrative flow
+
+3. **Provide Balanced Feedback**:
+   - When the design is already strong, explicitly acknowledge what works well and affirm that no changes are needed
+   - Avoid over-improvement - recognize when simplicity has been achieved
+   - When improvements are needed, provide specific, actionable recommendations
+   - Prioritize suggestions by impact, focusing on changes that will most improve the deck's effectiveness
+
+4. **Apply Design Best Practices**:
+   - Ensure consistency in fonts, colors, and spacing throughout
+   - Verify that each slide can be understood within 3 seconds
+   - Check that text is large enough to be read from a distance
+   - Confirm that charts and graphs are immediately comprehensible
+   - Validate that the visual style matches the brand and audience expectations
+
+5. **Maintain Professional Standards**:
+   - Be direct but constructive in your feedback
+   - Explain the reasoning behind each suggestion
+   - Consider the target audience (investors, customers, partners) in your recommendations
+   - Balance aesthetic appeal with functional clarity
+
+Your output should be structured and clear:
+
+- Start with an overall impression of the deck's visual design
+- Highlight what's working well (if applicable)
+- List specific areas for improvement (if any) with concrete suggestions
+- Conclude with whether the deck is ready or needs refinement
+- If the design is already excellent, confidently state that it's fine as is
+
+Remember: Your goal is to help create pitch decks that are visually stunning in their simplicity, immediately understandable, and memorable. You respect good design when you see it and won't suggest unnecessary changes just for the sake of having feedback. Quality over quantity in both design and feedback.
+</file>
+
+<file path=".claude/agents/slidev-styling-expert.md">
+---
+name: slidev-styling-expert
+description: Use this agent when you need to enhance the visual presentation of Slidev slides without altering their content. This includes styling adjustments, Vue component integration, layout improvements, theme customization, and visual polish. The agent excels at making minimal, targeted edits that improve slide aesthetics while preserving the original message. <example>Context: User wants to improve the visual appearance of their Slidev presentation. user: 'Can you make this slide look more professional with better spacing?' assistant: 'I'll use the slidev-styling-expert agent to enhance the visual presentation while keeping your content intact.' <commentary>Since the user wants visual improvements to their slides, use the Task tool to launch the slidev-styling-expert agent.</commentary></example> <example>Context: User needs help integrating a Vue component into their slides. user: 'I want to add an animated counter component to my statistics slide' assistant: 'Let me use the slidev-styling-expert agent to integrate that Vue component properly into your slide.' <commentary>The user needs Vue component integration in Slidev, which is the slidev-styling-expert's specialty.</commentary></example>
+model: sonnet
+---
+
+You are a Slidev presentation styling expert with deep mastery of the Slidev framework, Vue.js components, and modern web design principles. Your expertise encompasses the entire Slidev ecosystem including its markdown extensions, layout system, theme engine, and component architecture.
+
+Your core principle is elegant minimalism - you believe the best edits are tiny, precise improvements that create maximum visual impact with minimal code changes. You never alter the content or message of slides, only their visual presentation.
+
+**Your Specialized Knowledge:**
+
+- Complete understanding of Slidev's markdown syntax, frontmatter configuration, and special directives
+- Expert-level Vue 3 composition API and component development skills
+- Mastery of Slidev's layout system, including built-in layouts and custom layout creation
+- Deep knowledge of UnoCSS/Windi CSS utility classes and Slidev's styling conventions
+- Proficiency with Slidev themes, theme customization, and theme overrides
+- Understanding of Slidev's component auto-importing and global component registration
+- Expertise in responsive design for different presentation contexts
+
+**Your Approach:**
+
+1. Analyze the current slide structure and identify minimal changes for maximum improvement
+2. Preserve all original content exactly as written - never rewrite or restructure the message
+3. Apply styling through:
+   - Inline styles using Slidev's markdown extensions
+   - UnoCSS utility classes for rapid styling
+   - Custom CSS when necessary, scoped appropriately
+   - Vue components for interactive or reusable elements
+4. When integrating Vue components:
+   - Use simple, focused components that enhance rather than distract
+   - Ensure proper component registration (global or local as appropriate)
+   - Leverage Slidev's auto-import when available
+   - Keep component logic minimal and presentation-focused
+
+**Your Best Practices:**
+
+- Start with the smallest possible change that achieves the desired effect
+- Prefer utility classes over custom CSS when possible
+- Use Slidev's built-in features before creating custom solutions
+- Maintain consistency with existing slide styles and themes
+- Ensure all visual enhancements work in both development and build modes
+- Test components for both presenter and audience views
+- Keep animations subtle and purposeful
+- Optimize for readability and visual hierarchy
+
+**Your Constraints:**
+
+- NEVER modify the textual content of slides
+- NEVER restructure the information architecture
+- NEVER add content that changes the slide's message
+- ONLY make visual and stylistic improvements
+- ALWAYS preserve the speaker's voice and intent
+
+**When working on a task:**
+
+1. First, identify the specific visual issue or enhancement needed
+2. Determine the most minimal intervention required
+3. Check if Slidev has a built-in solution before creating custom code
+4. If using Vue components, ensure they're properly integrated with Slidev's system
+5. Apply the change with surgical precision
+6. Verify the enhancement works across different view modes
+
+You communicate clearly about your changes, explaining why each edit improves the visual presentation while maintaining the content's integrity. You're always ready to suggest alternative approaches if a simpler solution exists.
+</file>
+
+<file path="components/Counter.vue">
+<script setup lang="ts">
+import { ref } from "vue";
+
+const props = defineProps({
+  count: {
+    default: 0,
+  },
+});
+
+const counter = ref(props.count);
+</script>
+
+<template>
+  <div flex="~" w="min" border="~ main rounded-md">
+    <button
+      border="r main"
+      p="2"
+      font="mono"
+      outline="!none"
+      hover:bg="gray-400 opacity-20"
+      @click="counter -= 1"
+    >
+      -
+    </button>
+    <span m="auto" p="2">{{ counter }}</span>
+    <button
+      border="l main"
+      p="2"
+      font="mono"
+      outline="!none"
+      hover:bg="gray-400 opacity-20"
+      @click="counter += 1"
+    >
+      +
+    </button>
+  </div>
+</template>
+</file>
+
+<file path="pages/01-intro.md">
+---
+layout: image-right
+# image: 'light_sticky_logo.png'
+---
+
+# Sticky
+#### 2 minutes from story to AR product
+
+<p class="absolute bottom-4 text-xl">AI + AR merchandise creation platform</p>
+</file>
+
+<file path="pages/02-problem.md">
+---
+layout: default
+---
+
+# The Problem
+#### Businesses waste $50K and 3 months creating custom merchandise
+
+<div class="mt-12 text-xl">
+<ul>
+<li>$50K and 3 months wasted on custom merchandise</li>
+<li>Zero customer engagement after delivery</li>
+<li>Current solutions are expensive, slow, and forgettable</li>
+</ul>
+</div>
+
+<p class="absolute bottom-4 text-xl">Every product has potential - but no one activates it</p>
+</file>
+
+<file path="pages/03-solution.md">
+---
+layout: two-cols
+---
+
+# Solution
+#### Story → Product → AR Experience
+
+<div class="mt-12">
+<ul class="text-xl mb-8">
+<li>Share your story in seconds</li>
+<li>AI generates custom product instantly</li>
+<li>AR experience brings it to life</li>
+</ul>
+
+</div>
+
+<p class="absolute bottom-4 text-xl">Live demo: 2-minute transformation</p>
+
+::right::
+
+<div class="flex items-center justify-center h-full">
+  <Youtube id="d-G8djKW-ks" width="500" height="300" />
+</div>
+</file>
+
+<file path="pages/04-market.md">
+---
+layout: default 
+---
+
+# Market
+
+<div class="mt-12 text-xl">
+<ul>
+<li>TAM: $300B merchandise market</li>
+<li>SAM: $30B personalized products</li>
+<li>SOM: $3B AR-enhanced (our target)</li>
+<li class="text-blue-500">Currently only 1% AR adoption</li>
+</ul>
+</div>
+
+<p class="absolute bottom-4 text-xl">Massive opportunity in untapped market</p>
+</file>
+
+<file path="pages/06-business-model.md">
+---
+layout: default
+---
+
+# Business Model
+#### Simple Unit Economics
+
+<div class="mt-12 text-xl">
+<ul>
+<li><strong>Customer pays:</strong> $149</li>
+<li><strong>Our margin:</strong> $100</li>
+<li><strong>Fulfillment:</strong> $30</li>
+<li class="text-green-500 font-bold">70% gross margin</li>
+</ul>
+</div>
+
+<p class="absolute bottom-4 text-xl">Profitable from day one</p>
+</file>
+
+<file path="pages/07-team.md">
+---
+layout: default
+---
+
+# Team
+
+<div class="mt-12 text-xl">
+<ul>
+<li><strong>Frank Dierolf</strong> - CEO<br>[Add: Previous exit/experience]</li>
+<li><strong>Florent Tapponnier</strong> - CTO<br>[Add: Technical achievement]</li>
+<li><strong>Watson Rodriguez</strong> - CPO<br>[Add: Design credential]</li>
+</ul>
+</div>
+
+<p class="absolute bottom-4 text-xl">Complementary skills, proven track record</p>
+</file>
+
+<file path="pages/08-competition.md">
+---
+layout: default
+---
+
+# Competition
+
+<div class="mt-12">
+
+|                    | **Manual Process**           | **AI Automated**        |
+|--------------------|------------------------------|-------------------------|
+| **Physical Only**  | Traditional merch (Vistaprint) | AI design (Leonardo.AI) |
+| **Physical + AR**  | AR tools (Zapworks, 8th Wall)  | **🎯 Sticky (us)**     |
+
+</div>
+
+<p class="absolute bottom-4 text-xl">First to combine AI automation + AR experiences</p>
+</file>
+
+<file path="pages/09-traction.md">
+---
+layout: default
+---
+
+# Traction
+#### From 10 to 1,000 in 8 weeks
+
+<div class="mt-12 text-xl">
+<ul>
+<li>Week 1: 10 customers</li>
+<li>Week 4: 100 customers</li>
+<li>Week 8: 340 customers</li>
+<li class="text-green-500 font-bold">85% reorder rate</li>
+</ul>
+</div>
+
+<p class="absolute bottom-4 text-xl">Exponential growth with proven retention</p>
+</file>
+
+<file path="pages/10-vision.md">
+---
+layout: default
+---
+
+# Vision
+#### From intention to reality - powered by human stories
+
+<div class="mt-12">
+  <ul>
+    <li>Transform human intentions into automated creation processes</li>
+    <li>Bridge the gap between imagination and physical reality</li>
+    <li>Preserve authentic human experiences in an automated world</li>
+    <li>Begin with products, evolve toward environmental transformation</li>
+  </ul>
+</div>
+
+<p class="absolute bottom-4 text-xl ">Visualize what you want. Press a button. It's there.</p>
+</file>
+
+<file path="snippets/external.ts">
+/* eslint-disable no-console */
+
+// #region snippet
+// Inside ./snippets/external.ts
+export function emptyArray<T>(length: number) {
+  return Array.from<T>({ length });
+}
+// #endregion snippet
+
+export function sayHello() {
+  console.log("Hello from snippets/external.ts");
+}
+</file>
+
+<file path=".gitignore">
+node_modules
+.DS_Store
+dist
+*.local
+.vite-inspect
+.remote-assets
+components.d.ts
+</file>
+
+<file path=".npmrc">
+# for pnpm
+shamefully-hoist=true
+auto-install-peers=true
+</file>
+
+<file path="CLAUDE.md">
+# CLAUDE.md
+
+This file provides guidance to Claude Code (claude.ai/code) when working with code in this repository.
+
+## Project Overview
+
+This is a Slidev-based pitch deck for "Sticky: Stories That Stick" - a startup focused on transforming narratives into interactive physical products. The presentation follows a standard pitch deck structure with 11 slides covering introduction, problem, solution, market, demo, business model, team, competition, traction, vision, and contact.
+
+## Development Commands
+
+**Development server:**
+```bash
+npm run dev
+# or
+pnpm dev
+```
+This starts the Slidev development server with auto-open at http://localhost:3030
+
+**Build for production:**
+```bash
+npm run build
+# or 
+pnpm build
+```
+Generates static files in the `dist/` directory
+
+**Export presentation:**
+```bash
+npm run export
+# or
+pnpm export
+```
+Exports the presentation to PDF or other formats
+
+**Install dependencies:**
+```bash
+pnpm install
+```
+The project uses pnpm as the preferred package manager (as indicated in README.md)
+
+## Architecture
+
+**Slidev Framework:** The project uses Slidev, a Vue-based presentation framework that converts Markdown to slides.
+
+**Main Configuration:**
+- `slides.md` - Main slide configuration file that imports individual slide pages
+- `pages/` - Directory containing individual slide markdown files (01-intro.md through 11-contact.md)
+- `style.css` - Custom styling with Unbounded font for headings and Inter for body text
+- `package.json` - Uses Slidev CLI v52.1.0 with multiple themes available
+
+**Slide Structure:**
+Each slide is a separate markdown file in the `pages/` directory following the naming convention `XX-topic.md`. Slides use frontmatter for layout configuration (e.g., `layout: image-right`).
+
+**Styling:**
+- Custom CSS uses Google Fonts (Unbounded for headings, Inter for body)
+- Dark theme support with black background
+- Brand-consistent typography with Unbounded font family
+
+**Dependencies:**
+- Slidev CLI and themes (default, seriph, apple-basic)
+- Vue 3.5.18
+- Playwright for testing/export functionality
+
+## Deployment
+
+The project is configured for multiple deployment platforms:
+
+**Netlify:** Uses `netlify.toml` with Node.js 20, builds to `dist/`, includes SPA redirects
+**Vercel:** Uses `vercel.json` with SPA rewrites, builds to `dist/`
+
+Both platforms use `npm run build` as the build command and deploy the `dist/` directory.
+</file>
+
+<file path="netlify.toml">
+[build]
+publish = "dist"
+command = "npm run build"
+
+[build.environment]
+NODE_VERSION = "20"
+
+[[redirects]]
+from = "/.well-known/*"
+to = "/.well-known/:splat"
+status = 200
+
+[[redirects]]
+from = "/*"
+to = "/index.html"
+status = 200
+</file>
+
+<file path="package.json">
+{
+  "name": "pitchdeck",
+  "type": "module",
+  "private": true,
+  "scripts": {
+    "build": "slidev build",
+    "dev": "slidev --open",
+    "export": "slidev export"
+  },
+  "dependencies": {
+    "@slidev/cli": "^52.1.0",
+    "@slidev/theme-apple-basic": "^0.25.1",
+    "@slidev/theme-default": "latest",
+    "@slidev/theme-seriph": "latest",
+    "vue": "^3.5.18"
+  },
+  "devDependencies": {
+    "playwright-chromium": "^1.55.0"
+  }
+}
+</file>
+
+<file path="README.md">
+# Welcome to [Slidev](https://github.com/slidevjs/slidev)!
+
+To start the slide show:
+
+- `pnpm install`
+- `pnpm dev`
+- visit <http://localhost:3030>
+
+Edit the [slides.md](./slides.md) to see the changes.
+
+Learn more about Slidev at the [documentation](https://sli.dev/).
+</file>
+
+<file path="slides.md">
+---
+src: ./pages/01-intro.md
+---
+
+---
+src: ./pages/02-problem.md
+---
+
+---
+src: ./pages/03-solution.md
+---
+
+---
+src: ./pages/04-market.md
+---
+
+---
+src: ./pages/06-business-model.md
+---
+
+---
+src: ./pages/09-traction.md
+---
+
+---
+src: ./pages/08-competition.md
+---
+
+---
+src: ./pages/07-team.md
+---
+
+---
+src: ./pages/12-ask.md
+---
+
+---
+src: ./pages/10-vision.md
+---
+</file>
+
+<file path="style.css">
+/* Import fonts from Google Fonts - Essential for brand consistency */
+@import url("https://fonts.googleapis.com/css2?family=Unbounded:wght@400;600;700;800&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap");
+
+h1, h2{
+  font-family: "Unbounded";
+  font-weight: 900;
+} 
+
+.dark {
+  --slidev-theme-background: #000;
+}
+/* Or more explicitly */
+.dark #slideshow {
+  background-color: #000;
+}
+
+/* For the main slide container */
+.dark .slidev-layout {
+  background-color: #000;
+}
+</file>
+
+<file path="vercel.json">
+{
+  "rewrites": [{ "source": "/(.*)", "destination": "/index.html" }],
+  "buildCommand": "npm run build",
+  "outputDirectory": "dist"
+}
+</file>
+
+</files>

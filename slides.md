@@ -15,19 +15,7 @@ src: ./pages/04-market.md
 ---
 
 ---
-src: ./pages/05-demo.md
----
-
----
 src: ./pages/06-business-model.md
----
-
----
-src: ./pages/07-team.md
----
-
----
-src: ./pages/08-competition.md
 ---
 
 ---
@@ -35,9 +23,17 @@ src: ./pages/09-traction.md
 ---
 
 ---
-src: ./pages/10-vision.md
+src: ./pages/08-competition.md
 ---
 
 ---
-src: ./pages/11-contact.md
+src: ./pages/07-team.md
+---
+
+---
+src: ./pages/12-ask.md
+---
+
+---
+src: ./pages/10-vision.md
 ---

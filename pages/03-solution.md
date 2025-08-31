@@ -1,17 +1,23 @@
 ---
-layout: default
+layout: two-cols
 ---
 
-# Our Solution
-#### AI-powered product creation with interactive experiences
+# Solution
+#### Story → Product → AR Experience
 
 <div class="mt-12">
-<ol>
-<li>Share your story - Personal narrative or brand message</li>
-<li>AI generates design - Custom product in minutes, not hours</li>
-<li>Interactive experience - WebAR hologram tells your story when activated</li>
-<li>Instant ordering - From concept to delivery seamlessly</li>
-</ol>
+<ul class="text-xl mb-8">
+<li>Share your story in seconds</li>
+<li>AI generates custom product instantly</li>
+<li>AR experience brings it to life</li>
+</ul>
+
 </div>
 
-<p class="absolute bottom-4 text-xl ">From story to product in minutes</p>
+<p class="absolute bottom-4 text-xl">Live demo: 2-minute transformation</p>
+
+::right::
+
+<div class="flex items-center justify-center h-full">
+  <Youtube id="d-G8djKW-ks" width="500" height="300" />
+</div>

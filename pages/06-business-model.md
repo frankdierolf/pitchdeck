@@ -2,14 +2,16 @@
 layout: default
 ---
 
-# Two-Pillar Marketplace
-#### B2C and B2B
+# Business Model
+#### Simple Unit Economics
 
-<div class="mt-12">
-  <ul>
-    <li>Individual customers creating personalized products</li>
-    <li>Companies creating branded merchandise efficiently</li>
-  </ul>
+<div class="mt-12 text-xl">
+<ul>
+<li><strong>Customer pays:</strong> $149</li>
+<li><strong>Our margin:</strong> $100</li>
+<li><strong>Fulfillment:</strong> $30</li>
+<li class="text-green-500 font-bold">70% gross margin</li>
+</ul>
 </div>
 
-<p class="absolute bottom-4 text-xl">Revolutionizing both personal gifting and corporate merchandising</p>
+<p class="absolute bottom-4 text-xl">Profitable from day one</p>

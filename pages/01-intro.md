@@ -4,7 +4,7 @@ layout: image-right
 ---
 
 # Sticky
-#### Stories That Stick
+#### 2 minutes from story to AR product
 
-<p class="absolute bottom-4 text-xl ">Transforming narratives into interactive physical products</p>
+<p class="absolute bottom-4 text-xl">AI + AR merchandise creation platform</p>
 
