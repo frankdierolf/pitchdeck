@@ -1,17 +1,12 @@
 ---
-layout: default
+layout: center
 ---
 
-# Vision
-#### From intention to reality - powered by human stories
-
-<div class="mt-12">
-  <ul>
-    <li>Transform human intentions into automated creation processes</li>
-    <li>Bridge the gap between imagination and physical reality</li>
-    <li>Preserve authentic human experiences in an automated world</li>
-    <li>Begin with products, evolve toward environmental transformation</li>
-  </ul>
+<div class="flex items-center justify-center h-full flex-col">
+<h1 class="text-5xl font-bold mb-8">The Future</h1>
+<h5 class="text-3xl">Every physical product becomes a conversation</h5>
 </div>
 
-<p class="absolute bottom-4 text-xl ">Visualize what you want. Press a button. It's there.</p>
+<div class="flex items-center justify-center h-full">
+<p class="absolute bottom-4 text-lg text-center">Contact via frank_dierolf@web.de</p>
+</div>
