@@ -2,7 +2,7 @@
 layout: two-cols
 ---
 
-# Solution
+# Solution & Product
 
 #### Your products talk back
 
